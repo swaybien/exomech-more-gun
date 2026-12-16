@@ -1,0 +1,10 @@
+<prefab version="1.7.0">
+	<group name="LiftThruster" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<script name="LiftThrusterScript" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/script/ThrusterGun.lua" param0="tag=lifthruster" param1="prefab=MOD/prefab/LiftThruster.xml" param2="mode=lift">
+			<body tags="gun free MechTool lifthruster FireRate=5 mag=0 barrelx=1.0 barrely=-6.5 barrelz=-5.0 ShootStrength=0.30" pos="0.050 0.650 0.550" dynamic="true" desc="A forward pod with a downward nozzle for vertical lift. Remember to jump first before taking off, or flight will be unstable.">
+				<vox tags="unbreakable" pos="0.000 -0.650 -0.350" rot="0.0 0.0 0.0" density="0.7" file="MOD/vox/LiftThruster.vox" object="AR"/>
+				<location tags="barrel" pos="0.1 -0.65 -0.50"/>
+			</body>
+		</script>
+	</group>
+</prefab>

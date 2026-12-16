@@ -1,0 +1,10 @@
+<prefab version="1.7.0">
+	<group name="ThrusterGun" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<script name="ThrusterGunScript" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/script/ThrusterGun.lua" param0="tag=thrustergun" param1="prefab=MOD/prefab/ThrusterGun.xml" param2="mode=forward">
+			<body tags="gun free MechTool thrustergun FireRate=5 mag=0 barrelx=0 barrely=-4.0 barrelz=7.5 ShootStrength=0.30" pos="0.050 0.850 0.550" dynamic="true" desc="A ducted-fan jet gun that pushes the mech in the direction it points. Remember to jump first before taking off, or flight will be unstable.">
+				<vox tags="unbreakable" pos="0.000 -0.850 -0.200" rot="0.0 0.0 0.0" density="0.7" file="MOD/vox/ThrusterGun.vox" object="AR"/>
+				<location tags="barrel" pos="0.0 -0.40 0.75"/>
+			</body>
+		</script>
+	</group>
+</prefab>

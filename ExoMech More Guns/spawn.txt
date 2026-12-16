@@ -1,0 +1,6 @@
+MOD/prefab/ParticleGun.xml : [Tool]/Particle Gun
+MOD/prefab/LaserGun.xml : [Tool]/Laser Gun
+MOD/prefab/ThrusterGun.xml : [Tool]/Hand Thruster
+MOD/prefab/LiftThruster.xml : [Tool]/Lift Thruster
+MOD/prefab/RocketGun.xml : [Tool]/Rocket Launcher
+MOD/prefab/ParticleCannon.xml : [Tool]/Particle Cannon

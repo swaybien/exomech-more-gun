@@ -1,0 +1,73 @@
+#!/usr/bin/env bash
+# pre-commit 钩子：提交前执行排版、语法与结构检查
+# Pre-commit hook: run formatting, syntax and structure checks before committing
+# 启用：git config core.hooksPath .githooks / Enable: git config core.hooksPath .githooks
+# 可绕过：git commit --no-verify（远程 CI 门禁不可绕过） / Bypass: git commit --no-verify (remote CI gates cannot be bypassed)
+
+set -u
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+failed=0
+
+# 1. autocorrect 排版检查（暂存文件；尊重 .autocorrectignore）
+# 1. autocorrect formatting check (staged files; respects .autocorrectignore)
+if command -v autocorrect > /dev/null 2>&1; then
+  # 暂存文件（新增、修改、复制和重命名，排除删除）
+  # Staged files (added, modified, copied and renamed, excluding deletions)
+  staged="$(git diff --cached --name-only --diff-filter=ACMR)"
+  while IFS= read -r file; do
+    [ -n "$file" ] && [ -f "$file" ] || continue
+    autocorrect --lint "$file" || failed=1
+  done <<< "$staged"
+else
+  echo "警告：未安装 autocorrect，跳过排版检查"
+  echo "Warning: autocorrect is not installed; skipping formatting check"
+fi
+
+# 2. Lua 语法检查（全部脚本）
+# 2. Lua syntax check (all scripts)
+if command -v luac > /dev/null 2>&1; then
+  for file in "ExoMech More Guns/script/"*.lua; do
+    [ -f "$file" ] || continue
+    luac -p "$file" || failed=1
+  done
+else
+  echo "警告：未安装 luac，跳过 Lua 语法检查"
+  echo "Warning: luac is not installed; skipping Lua syntax check"
+fi
+
+# 3. XML 结构检查（全部 prefab）
+# 3. XML structure check (all prefabs)
+if command -v python3 > /dev/null 2>&1; then
+  python3 - <<'PY' || failed=1
+import glob
+import xml.etree.ElementTree as ET
+
+for path in sorted(glob.glob("ExoMech More Guns/prefab/*.xml")):
+    ET.parse(path)
+PY
+else
+  echo "警告：未安装 python3，跳过 XML 结构检查"
+  echo "Warning: python3 is not installed; skipping XML structure check"
+fi
+
+# 4. 提交信息语法检查脚本自测
+# 4. Self-test for the commit message syntax checker
+if command -v node > /dev/null 2>&1; then
+  if ! node scripts/check-grammar.mjs > /dev/null; then
+    echo "错误：scripts/check-grammar.mjs 自测失败"
+    echo "Error: scripts/check-grammar.mjs self-test failed"
+    node scripts/check-grammar.mjs || true
+    failed=1
+  fi
+else
+  echo "警告：未安装 node，跳过提交信息语法脚本自测"
+  echo "Warning: node is not installed; skipping commit message syntax checker self-test"
+fi
+
+if [ "$failed" -ne 0 ]; then
+  echo "错误：提交前检查未通过，请修复后重新提交"
+  echo "Error: pre-commit checks failed; fix the issues and try again"
+  exit 1
+fi
+exit 0

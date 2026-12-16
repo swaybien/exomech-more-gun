@@ -1,0 +1,10 @@
+<prefab version="1.7.0">
+	<group name="LaserGun" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<script name="LaserGunScript" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/script/LaserGun.lua">
+			<body tags="gun free MechTool lasergun FireRate=2.4 mag=0 barrelx=0 barrely=3.5 barrelz=-21.5 ShootStrength=0.90" pos="0.050 0.250 0.550" dynamic="true" desc="Projects an instant cutting beam that slices through most materials.">
+				<vox tags="unbreakable" pos="0.000 -0.250 -0.850" rot="0.0 0.0 0.0" density="0.7" file="MOD/vox/LaserGun.vox" object="AR"/>
+				<location tags="barrel" pos="0.0 0.35 -2.15"/>
+			</body>
+		</script>
+	</group>
+</prefab>

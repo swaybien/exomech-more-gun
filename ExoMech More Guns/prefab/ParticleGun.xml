@@ -1,0 +1,10 @@
+<prefab version="1.7.0">
+	<group name="ParticleGun" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<script name="ParticleGunScript" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/script/ParticleGun.lua">
+			<body tags="gun free MechTool particlegun FireRate=5 mag=0 barrelx=0 barrely=5.0 barrelz=-21.5 ShootStrength=0.30" pos="0.050 0.250 0.550" dynamic="true" desc="A compact energy sidearm firing visible particle rounds that ignite surfaces on impact.">
+				<vox tags="unbreakable" pos="0.000 -0.250 -0.950" rot="0.0 0.0 0.0" density="0.7" file="MOD/vox/ParticleGun.vox" object="AR"/>
+				<location tags="barrel" pos="0.0 0.50 -2.15"/>
+			</body>
+		</script>
+	</group>
+</prefab>
