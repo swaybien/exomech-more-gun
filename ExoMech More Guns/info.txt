@@ -10,78 +10,15 @@ sc_name = ExoMech：更多武器
 
 author = pj568
 
-en_description = Adds weapons and thrusters items for ExoMech:
-an igniting Particle Gun, a cutting Laser Gun, Hand and Lift Thrusters, a heavy Particle Cannon with explosive impacts, and a five-round Rocket Launcher.
-
-When using the thrusters, jump first or the flight will be unstable.
-
-Requires ExoMech by Laz: https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292
-
-Demo map: gm_construct [MP]: https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
-ru_description = Добавляет оружие и ускорители для ExoMech:
-поджигающий пучковый пистолет, режущий лазер, ручной и подъёмный ускорители, тяжёлую пучковую пушку с взрывными попаданиями и пятизарядный револьверный ракетомет.
-
-При использовании ускорителей сначала подпрыгните, иначе полёт будет неустойчивым.
-
-Требуется ExoMech (автор Laz): https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292
-
-Демонстрационная карта: gm_construct [MP]: https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
-de_description = Fügt Waffen und Schubdüsen für ExoMech hinzu:
-eine zündende Partikelpistole, eine schneidende Laserkanone, Hand- und Hub-Schubdüsen, eine schwere Partikelkanone mit Explosionstreffern und einen Revolver-Raketenwerfer mit fünf Schüssen.
-
-Bei Verwendung der Schubdüsen zuerst springen, sonst ist der Flug instabil.
-
-Benötigt ExoMech von Laz: https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292
-
-Verwendete Demokarte: gm_construct [MP]: https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
-es_description = Añade armas y propulsores para ExoMech:
-pistola de partículas incendiaria, cañón láser cortante, propulsores de mano y elevación, cañón de partículas pesado con impactos explosivos y un lanzacohetes revólver de cinco disparos.
-
-Al usar los propulsores, salta primero o el vuelo será inestable.
-
-Requiere ExoMech de Laz: https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292
-
-Mapa de demostración: gm_construct [MP]: https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
-it_description = Aggiunge armi e propulsori per ExoMech:
-pistola a particelle incendiaria, laser da taglio, propulsori a mano e di sollevamento, cannone a particelle pesante con impatti esplosivi e un lanciarazzi a tamburo da cinque colpi.
-
-Quando usi i propulsori, salta prima, altrimenti il volo sarà instabile.
-
-Richiede ExoMech di Laz: https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292
-
-Mappa dimostrativa: gm_construct [MP]: https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
-fr_description = Ajoute des armes et propulseurs pour ExoMech :
-pistolet à particules incendiaire, laser de découpe, propulseurs à main et de portance, canon à particules lourd à impacts explosifs et lance-roquettes à barillet de cinq coups.
-
-Lors de l'utilisation des propulseurs, sautez d'abord, sinon le vol sera instable.
-
-Nécessite ExoMech par Laz : https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292
-
-Carte de démonstration : gm_construct [MP] : https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
-jp_description = ExoMech 用の武器とスラスターを追加します：
-着火する粒子ガン、切断用レーザー、ハンド／リフトスラスター、爆発着弾を備えた重粒子キャノン、5 発装填のリボルバー式ロケットランチャー。
-
-スラスターを使うときは、先にジャンプしないと飛行が安定しません。
-
-ExoMech（作者 Laz）が必要です：https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292
-
-デモマップ：gm_construct [MP]：https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
-pl_description = Dodaje broń i silniki odrzutowe dla ExoMech:
-podpalający pistolet cząsteczkowy, laser tnący, ręczny i pionowy silnik, ciężką armatę cząsteczkową z wybuchowymi trafieniami oraz pięciostrzałową wyrzutnię rakiet.
-
-Podczas korzystania z silników odrzutowych najpierw skocz, inaczej lot będzie niestabilny.
-
-Wymaga ExoMech autorstwa Laz: https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292
-
-Mapa demonstracyjna: gm_construct [MP]: https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
-sc_description = 为 ExoMech 添加武器与推进器：
-可点燃目标的粒子枪、切割激光枪、手持与抬升推进器、带范围爆炸的重型粒子炮，以及五发装填的火箭发射器。
-
-使用推进器时先跳跃，否则飞行会不稳定。
-
-需要 ExoMech（作者 Laz）：https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292
-
-演示地图：gm_construct [MP]：https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
+en_description = Adds weapons and thrusters items for ExoMech: an igniting Particle Gun, a cutting Laser Gun, Hand and Lift Thrusters, a heavy Particle Cannon with explosive impacts, and a five-round Rocket Launcher. When using the thrusters, jump first or the flight will be unstable. Requires ExoMech by Laz: https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292 Demo map: gm_construct [MP]: https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
+ru_description = Добавляет оружие и ускорители для ExoMech: поджигающий пучковый пистолет, режущий лазер, ручной и подъёмный ускорители, тяжёлую пучковую пушку с взрывными попаданиями и пятизарядный револьверный ракетомет. При использовании ускорителей сначала подпрыгните, иначе полёт будет неустойчивым. Требуется ExoMech (автор Laz): https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292 Демонстрационная карта: gm_construct [MP]: https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
+de_description = Fügt Waffen und Schubdüsen für ExoMech hinzu: eine zündende Partikelpistole, eine schneidende Laserkanone, Hand- und Hub-Schubdüsen, eine schwere Partikelkanone mit Explosionstreffern und einen Revolver-Raketenwerfer mit fünf Schüssen. Bei Verwendung der Schubdüsen zuerst springen, sonst ist der Flug instabil. Benötigt ExoMech von Laz: https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292 Verwendete Demokarte: gm_construct [MP]: https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
+es_description = Añade armas y propulsores para ExoMech: pistola de partículas incendiaria, cañón láser cortante, propulsores de mano y elevación, cañón de partículas pesado con impactos explosivos y un lanzacohetes revólver de cinco disparos. Al usar los propulsores, salta primero o el vuelo será inestable. Requiere ExoMech de Laz: https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292 Mapa de demostración: gm_construct [MP]: https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
+it_description = Aggiunge armi e propulsori per ExoMech: pistola a particelle incendiaria, laser da taglio, propulsori a mano e di sollevamento, cannone a particelle pesante con impatti esplosivi e un lanciarazzi a tamburo da cinque colpi. Quando usi i propulsori, salta prima, altrimenti il volo sarà instabile. Richiede ExoMech di Laz: https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292 Mappa dimostrativa: gm_construct [MP]: https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
+fr_description = Ajoute des armes et propulseurs pour ExoMech : pistolet à particules incendiaire, laser de découpe, propulseurs à main et de portance, canon à particules lourd à impacts explosifs et lance-roquettes à barillet de cinq coups. Lors de l'utilisation des propulseurs, sautez d'abord, sinon le vol sera instable. Nécessite ExoMech par Laz : https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292 Carte de démonstration : gm_construct [MP] : https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
+jp_description = ExoMech 用の武器とスラスターを追加します：着火する粒子ガン、切断用レーザー、ハンド／リフトスラスター、爆発着弾を備えた重粒子キャノン、5 発装填のリボルバー式ロケットランチャー。スラスターを使うときは、先にジャンプしないと飛行が安定しません。ExoMech（作者 Laz）が必要です：https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292 デモマップ：gm_construct [MP]：https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
+pl_description = Dodaje broń i silniki odrzutowe dla ExoMech: podpalający pistolet cząsteczkowy, laser tnący, ręczny i pionowy silnik, ciężką armatę cząsteczkową z wybuchowymi trafieniami oraz pięciostrzałową wyrzutnię rakiet. Podczas korzystania z silników odrzutowych najpierw skocz, inaczej lot będzie niestabilny. Wymaga ExoMech autorstwa Laz: https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292 Mapa demonstracyjna: gm_construct [MP]: https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
+sc_description = 为 ExoMech 添加武器与推进器：可点燃目标的粒子枪、切割激光枪、手持与抬升推进器、带范围爆炸的重型粒子炮，以及五发装填的火箭发射器。使用推进器时先跳跃，否则飞行会不稳定。需要 ExoMech（作者 Laz）：https://steamcommunity.com/sharedfiles/filedetails/?id=3012322292 演示地图：gm_construct [MP]：https://steamcommunity.com/sharedfiles/filedetails/?id=3660133917
 
 tags = Tool
 preview = preview_teardown.jpg
